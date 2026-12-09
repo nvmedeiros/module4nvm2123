@@ -24,7 +24,7 @@ The buttons are built into the board, and the fetch button is GPIO 35
 
 ### 3D-printed parts
 
-The CAD files are linked in the files. I custom made the servo horn that functions as a wagging dog tail. My professor, Dr. Tiffany Tseng, provided the .STL file of the stand that holds the ESP32 and servo motor. I did not edit this file. 
+The CAD files are linked in the files, labeled `nvm2123ServoTail.stl` and `module-4-stand.stl`. I custom made the servo horn that functions as a wagging dog tail. My professor, Dr. Tiffany Tseng, provided the .STL file of the stand that holds the ESP32 and servo motor. I did not edit this file. 
 
 ![servo tail movement](media/tailwag.gif)
 
